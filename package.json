@@ -1,0 +1,20 @@
+{
+  "name": "tetherWDK-wallet",
+  "version": "1.0.0",
+  "main": "App.js",
+  "scripts": {
+    "android": "react-native run-android",
+    "ios": "react-native run-ios",
+    "web": "react-native-web-start",
+    "start": "react-native start --reset-cache",
+    "test": "jest"
+  },
+  "dependencies": {
+    "@react-navigation/bottom-tabs": "^7.8.8",
+    "@react-navigation/native": "^7.1.22",
+    "@solana/web3.js": "^1.98.4",
+    "bitcoinjs-lib": "^7.0.0",
+    "react-native-svg": "^15.15.0",
+    "react-native-vector-icons": "^10.3.0"
+  }
+}
